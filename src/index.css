@@ -1,0 +1,289 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #C9A86A;
+  --color-obsidian: #0B0D10;
+  --color-graphite: #1C2026;
+  --color-ivory: #F5F3EF;
+
+  --font-sans: "Manrope", sans-serif;
+  --font-display: "Playfair Display", serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #0B0D10;
+  color: #F5F3EF;
+  font-family: "Manrope", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+}
+
+input,
+select,
+textarea {
+  color-scheme: dark;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  transition: all 0.2s ease;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  background: #C9A86A;
+  color: #0B0D10;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0D10;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C9A86A;
+  border-radius: 10px;
+}
+
+
+
+/* ==================================
+   VELTRIVO PREMIUM FINISHING
+================================== */
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+::selection {
+  background: #C9A86A;
+  color: #0B0D10;
+}
+
+/* Premium Scrollbar */
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0D10;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C9A86A;
+  border-radius: 10px;
+}
+
+/* Reveal Animation */
+
+@keyframes revealUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-reveal {
+  animation: revealUp 0.5s ease-out both;
+}
+
+/* Premium Image Animation */
+
+.premium-image {
+  overflow: hidden;
+}
+
+.premium-image img {
+  transition: transform 0.7s ease;
+}
+
+.premium-image:hover img {
+  transform: scale(1.06);
+}
+
+/* Smooth Interactive Elements */
+
+button,
+a,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:not(:disabled) {
+  cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #C9A86A;
+  outline-offset: 4px;
+}
+
+/* Form Styling */
+
+select option {
+  background: #1C2026;
+  color: #F5F3EF;
+}
+
+input[type="date"],
+input[type="time"] {
+  color-scheme: dark;
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+}
+
+/* Print Compatibility */
+
+@media print {
+
+  html {
+    color-scheme: light;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+}
+
+
+
+/* VELTRIVO FINAL PREMIUM STYLING */
+
+body {
+  background-color: #0B0D10;
+  color: #F5F3EF;
+  overflow-x: hidden;
+}
+
+/* Premium headings */
+
+h1, h2 {
+  letter-spacing: -0.025em;
+}
+
+/* Smooth buttons */
+
+button, a {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* Premium gold buttons */
+
+button.bg-gold:hover,
+a.bg-gold:hover {
+  box-shadow: 0 5px 25px rgba(201, 168, 106, 0.2);
+}
+
+/* Vehicle card images */
+
+article img {
+  transition: transform 0.6s ease;
+}
+
+article:hover img {
+  transform: scale(1.04);
+}
+
+/* Form focus effects */
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #C9A86A;
+  box-shadow: 0 0 0 2px rgba(201, 168, 106, 0.1);
+}
+
+/* Mobile optimization */
+
+@media (max-width: 640px) {
+  h1, h2 {
+    overflow-wrap: break-word;
+  }
+
+  input, select, textarea {
+    font-size: 16px;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  article img,
+  button,
+  a {
+    transition: none;
+  }
+
+  article:hover img {
+    transform: none;
+  }
+}
+
